@@ -11,6 +11,10 @@ containers and no outside services.
 > toward. It is not a list of things that work. An item counts as working only once it passes
 > against independent software (see [How it is checked](#how-it-is-checked)).
 
+## Plans
+
+[docs/roadmap.md](docs/roadmap.md) is everything mock has to do and has done. [docs/workplan.md](docs/workplan.md) is what is being built now, and next. The rules are in [how we plan](https://github.com/spirefyio/spirefy/blob/main/docs/planning.md).
+
 ## Why
 
 Testing an API client, an SDK or a workflow runner against real infrastructure usually means

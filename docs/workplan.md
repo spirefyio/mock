@@ -26,4 +26,4 @@ Step 21c. After mock-2. The stages, in the pull request's order: the schemas, th
 
 - Tests it needs, as the README states the bar: each protocol is checked against independent software, with the same client scenarios run against the real thing and against mock and the results compared (Mosquitto, RabbitMQ and Apache Kafka for the brokers; established OAuth 2.0, OpenID Connect and SAML tools for the identity provider), in CI, never as a dependency of the library.
 
-The items after these, mock-4 to mock-6 in the roadmap (`spirefy mock` and `workflow --mock`, recording and playing back real answers, and the other protocols), wait for them and for core's `workflow --mock` (core-28).
+The items after these, mock-4 to mock-6 in the roadmap (`spirefy mock` and `run --mock`, recording and playing back real answers, and the other protocols), wait for them and for core's `run --mock` (core-28).

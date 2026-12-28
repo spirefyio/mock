@@ -27,7 +27,7 @@ Everything mock has to do, and everything it has done: every open issue, every i
   - [ ] c. Stage 4: the HTTP mock (routing, response selection, generated data, request validation, the supported and refused JSON Schema keywords)
   - [ ] d. Stage 5: JOSE (JWT verification per RFC 7515, 7519 and 8725; `alg: none`, key confusion, `crit` and `b64` refused)
   - [ ] e. Stage 6: auth and the identity provider (API keys, Basic, Bearer with HS256, ES256 and Ed25519, deliberately defective tokens, the client-credentials token endpoint, a clock a test can move or freeze)
-- [ ] **mock-4. `spirefy mock`, and `spirefy workflow --mock`: mock's half** (R183; needs mock-3, core-28 and cli) · step 21d
+- [ ] **mock-4. `spirefy mock`, and `spirefy run --mock`: mock's half** (R183; needs mock-3, core-28 and cli) · step 21d
 - [ ] **mock-5. Record real answers, and play them back** (R183; needs mock-4) · step 21e
   - Keys are never recorded (the product's roadmap).
 - [ ] **mock-6. Mocks for GraphQL, SOAP, WebSocket and MQTT** (needs steps 18 to 20 of the product, and mock-3) · step 21f
